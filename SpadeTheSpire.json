@@ -1,0 +1,11 @@
+{
+    "id": "CoriVC-SpadeTheSpire",
+    "name": "Spade the Spire",
+    "author": ["CorrinVC"],
+    "description": "Adds Slay the Spire Friends of Jimbo Cards to the spades suit",
+    "prefix": "cvsts",
+    "main_file": "SpadeTheSpire.lua",
+    "badge_color": "8124a6",
+    "dependencies": [],
+    "version": "1.0.0"
+}
